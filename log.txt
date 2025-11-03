@@ -1,0 +1,15 @@
+-----Program Started-----
+File created successfully: data123.txt
+Data written to file: data123.txt
+Reading file from data: data123.txt
+-----Program Ended-----
+-----Program Started-----
+File already exists: data123.txt
+Data written to file: data123.txt
+Reading file from data: data123.txt
+-----Program Ended-----
+-----Program Started-----
+File already exists: data123.txt
+Data written to file: data123.txt
+Reading file from data: data123.txt
+-----Program Ended-----

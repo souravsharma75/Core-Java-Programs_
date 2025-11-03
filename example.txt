@@ -1,0 +1,2 @@
+Hello, BufferedWriter is more efficient
+Second line
